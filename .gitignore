@@ -1,0 +1,18 @@
+# Teamwork orchestration & ephemeral docs (NEVER commit)
+.agents/
+/PROJECT.md
+/TEST_INFRA.md
+/TEST_READY.md
+
+# Dependencies & Build outputs
+node_modules/
+dist/
+dist-ssr/
+coverage/
+playwright-report/
+test-results/
+
+# OS & Local environment files
+.DS_Store
+*.local
+*.tsbuildinfo
