@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family:
+      "Hiragino Maru Gothic ProN",
+      "Rounded Mplus 1c",
+      "Noto Sans CJK JP",
+      "Noto Sans JP",
+      system-ui,
+      -apple-system,
+      sans-serif;
+    background: linear-gradient(160deg, #fff0f8 0%, #f3e8ff 50%, #e0f7ff 100%);
+    color: #4a2545;
+  }
+}
